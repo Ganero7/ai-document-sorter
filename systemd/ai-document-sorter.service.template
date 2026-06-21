@@ -1,0 +1,25 @@
+[Unit]
+Description=AI Document Sorter
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=__SERVICE_USER__
+Group=__SERVICE_GROUP__
+
+WorkingDirectory=__APP_DIR__
+EnvironmentFile=__APP_DIR__/.env
+Environment=PYTHONUNBUFFERED=1
+Environment=RCLONE_CONFIG=__APP_DIR__/config/rclone.conf
+
+ExecStart=__APP_DIR__/.venv/bin/ai-document-sorter
+
+Restart=on-failure
+RestartSec=15
+
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

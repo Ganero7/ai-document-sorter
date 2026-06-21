@@ -1,0 +1,8 @@
+{
+  "fallback_person": "Unknown",
+  "people": {
+    "Person One": "Person One",
+    "Person Two": "Person Two",
+    "Unknown": "Unknown"
+  }
+}

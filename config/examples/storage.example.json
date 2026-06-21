@@ -1,0 +1,11 @@
+{
+  "provider": "rclone",
+  "source": {
+    "path": "your-remote:Incoming"
+  },
+  "sorted_originals": {
+    "path": "your-remote:Sorted/Originals"
+  },
+  "destination_root": "your-remote:Sorted/Documents",
+  "temp_dir": "runtime/tmp_gemini"
+}

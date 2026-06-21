@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-document-sorter"
+version = "0.1.0"
+description = "AI-powered sorting, renaming, delivery, and deadline detection for scanned PDF documents."
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai==1.74.0",
+    "python-dotenv==1.2.2",
+    "requests==2.33.1",
+    "google-api-python-client==2.197.0",
+    "google-auth==2.50.0",
+    "google-auth-oauthlib==1.4.0",
+]
+
+[project.scripts]
+ai-document-sorter = "ai_document_sorter.sorter:main"
+ai-document-sorter-configure = "ai_document_sorter.setup_wizard:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,117 @@
+# ============================================================
+# Secrets and local configuration
+# ============================================================
+.env
+.env.*
+!.env.example
+
+config.json
+config.local.json
+config/*.json
+!config/examples/
+!config/examples/*.example.json
+!config/examples/*.example.yaml
+!config/examples/*.example.yml
+
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+*.pem
+*.key
+*.p12
+*.pfx
+
+# rclone configuration and authentication
+rclone.conf
+.rclone.conf
+.config/rclone/
+**/rclone.conf
+
+# ============================================================
+# Personal documents and generated data
+# ============================================================
+*.pdf
+*.PDF
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+incoming/
+processed/
+sorted/
+work/
+temp/
+tmp/
+tmp_*/
+ai_sorter_temp/
+runtime/
+state/
+data/
+downloads/
+uploads/
+
+# Processing databases and state files
+ai_processed_files.json
+calendar_created_events.json
+processed_files.json
+*.state.json
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================
+# Logs, backups and runtime output
+# ============================================================
+*.log
+logs/
+backups/
+backup/
+*.bak
+*.bak.*
+*.backup
+*.old
+*.orig
+*.swp
+*~
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+venv/
+.venv/
+env/
+ENV/
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ============================================================
+# Editors and operating systems
+# ============================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Local deployment files
+# ============================================================
+local/
+private/
+secrets/
+deployment.local/
+*.service.local
